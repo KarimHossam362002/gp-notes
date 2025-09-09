@@ -1,2 +1,0 @@
-Videos Filtration through Detecting Violent Content in Videos
-PNEUMONIA detection and recognition based on x-ray imaging using deep learning
