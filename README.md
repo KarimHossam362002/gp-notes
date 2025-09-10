@@ -9,3 +9,33 @@
 - Github & ChatGPT
 
 - [Google Scholarship](https://scholar.google.com/)
+
+
+## Filtration Requirments
+
+- Define the problem
+
+- We must determine what is I/O and the algorithms
+
+
+- Hardware | Sensors & MCU (Recommended)
+
+- IoT
+
+- Backend Tech (Recommended)
+
+
+- Ai Model (Mandatory)
+
+    - GAN & PS2-MAN
+    - CNN
+    - VGG16
+    - YOLOv5-v8-v11
+
+
+- Dataset used
+
+
+- Project plan for 1 Year
+
+

@@ -1,0 +1,22 @@
+Key Features:
+
+Multi-Resolution Generative Process
+The model progressively generates images from low to high resolution. It starts by producing a low-quality version and then refines it step by step through hidden layers to reach a high-resolution output 
+arXiv
+ResearchGate
+.
+
+Multiple Discriminators
+Rather than using a single discriminator, PS²-MAN employs multiple discriminators at different hidden (intermediate) layers. Each discriminator supervises the generator at a specific resolution level, improving the overall synthesis quality 
+ResearchGate
+arXiv
+.
+
+CycleGAN Framework
+The model incorporates a CycleGAN-like structure to leverage paired data when converting between photo and sketch domains. This cycle-consistency helps ensure that translations are accurate and reversible 
+arXiv
+Papers With Code
+.
+
+Superior Performance
+Experiments show PS²-MAN outperforms models like Pix2Pix and CycleGAN, achieving higher metrics (e.g., SSIM, FSIM) and better photo–sketch matching rates on datasets such as CUHK and CUFSF

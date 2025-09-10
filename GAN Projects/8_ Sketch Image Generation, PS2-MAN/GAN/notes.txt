@@ -1,0 +1,19 @@
+YOUTUBE
+https://www.youtube.com/watch?v=TpMIssRdhco&ab_channel=IBMTechnology
+
+Generator and Disriminator
+
+
+✨ Applications of GANs
+
+Image Generation → Create realistic photos, artwork, or even deepfakes.
+
+Super-Resolution → Sharpen low-quality images into high resolution. // PS2-MAN
+
+Data Augmentation → Generate extra training data for AI models.
+
+Style Transfer → Apply an artistic style (e.g., Van Gogh painting) to a normal photo.
+
+Video & 3D Modeling → Generate lifelike animations or 3D objects.
+
+Medical Imaging → Synthesize scans for research without exposing patient data.
