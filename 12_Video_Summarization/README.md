@@ -1,5 +1,3 @@
-# Untitled
-
 # Video Summarization Tool
 
 ## Abstract
