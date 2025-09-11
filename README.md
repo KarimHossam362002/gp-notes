@@ -35,6 +35,7 @@
 
 - Dataset used
 
+- Define duability and difficulty of project execution
 
 - Project plan for 1 Year
 
