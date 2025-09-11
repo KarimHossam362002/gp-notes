@@ -1,5 +1,3 @@
-# ALI NEW IDEAS GP
-
 # SMART COFFEE MACHINE
 
 ## Abstract
