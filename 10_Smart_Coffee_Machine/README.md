@@ -116,7 +116,10 @@ The System will provide the user with a report that will contain graphs and huma
 2. **Predicting Health Effects (like blood pressure)**
     - If you want the system to *predict exact effects* based on coffee + sleep data, then yes, you’d need a dataset (from research or collected users).
     - But in your plan, you’re just showing **percentages / approximations** (not medical diagnosis), so you can use **rule-based logic** instead of AI.
+**Note:**
+- [diet dataset](https://www.kaggle.com/discussions/accomplishments/519323) ⇒ Contains a section for coffee consumption
 
+  
 ## Previous Work ( Scholarships )
 
 - [Caffeine & Wearable Monitoring of Sleep](https://pubmed.ncbi.nlm.nih.gov/40362813/)
