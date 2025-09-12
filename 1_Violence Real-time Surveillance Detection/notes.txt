@@ -1,0 +1,65 @@
+Abstract:
+We want to prevent problem before it happens and when it happens we need our system to output
+a warn the people and solve the problem
+Violence can happen everywhere
+Rescue 
+
+
+Components:
+LCD screen
+Buzzer
+LEDs
+MCU
+
+
+Input: 
+	1-Real-time Camera
+	
+Outputs:
+
+
+1-Binary is_violent: true/false with symbol
+
+Temporal localization: list of {label, start_time, end_time, confidence}.
+
+Level of Danger: array of score per frame for plotting or smoothing.
+
+
+Tech used:
+	1-Languages & libs: Python, OpenCV,NumPy, 
+		PyTorch (preferred) or TensorFlow.
+		
+
+Feautres:
+	1-Violence
+		Covering Camera
+		Choking
+		Lying Down
+		Running
+		Restricted areas
+	2-Danger Detection (Fire).
+	3-Face recognition "crying"
+	4-Help hand gestures
+	5-Cloud monitoring => ??????????????????
+
+
+Additional to save clips from abnormal actions
+
+		
+References:
+https://youtu.be/LbvSEq0ZGEk?t=111
+Dataset used : https://www.kaggle.com/datasets/iraqai/violencewights-combo94-cnn-lstm
+Github repo : https://github.com/mamonraab/Real-Time-Violence-Detection-in-Video-?tab=readme-ov-file
+IEEE : https://ieeexplore.ieee.org/document/8852616
+LSTM : https://www.youtube.com/watch?v=b61DPVFX03I&t=30s&ab_channel=IBMTechnology
+
+
+2nd Github repo : https://github.com/engares/MoViNets-for-Violence-Detection-in-Live-Video-Streaming?tab=readme-ov-file
+
+3rd Github repo(Abdelrahman):
+https://github.com/Abdulrahman-Adel/Real-Life-Violence-Detection?utm_source=chatgpt.com
+
+4th Github repo:
+https://github.com/Rahul-Vasan/Realtime-Violence-Detection?utm_source=chatgpt.com
+
+https://youtu.be/wAoi7i4usUo

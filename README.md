@@ -35,6 +35,8 @@
 
 - Dataset used
 
+- Archeticture picture or flowchart (Recommended)
+
 - Define duability and difficulty of project execution
 
 - Project plan for 1 Year

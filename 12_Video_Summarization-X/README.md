@@ -17,7 +17,7 @@ This project will help many people to gain value from valuable videos that they 
 2- will understand
 
 - audio → transcribe the audio first using models like vosk or whisper then use (pre-trained models APIsas training a model on various scientific topics will be impossible for a graduation project)
-- video →should detect the key frames then analyze them then combine the content out of these frames and combine them with the audio transcribtion then giving it to the NLP Models.
+- video → should detect the key frames then analyze them then combine the content out of these frames and combine them with the audio transcribtion then giving it to the NLP Models.
 
 ## Models
 
